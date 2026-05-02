@@ -1,4 +1,3 @@
-# graph_tools.py - простой класс для графа (студенческая работа)
 import numpy as np
 
 class Graph:

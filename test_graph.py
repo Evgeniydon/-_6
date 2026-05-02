@@ -1,4 +1,3 @@
-#  пример использования класса Graph
 from main import Graph
 import numpy as np
 
